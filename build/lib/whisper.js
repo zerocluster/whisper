@@ -1,9 +1,9 @@
 import childProcess from "node:child_process";
 import fs from "node:fs";
-import { pipeline } from "node:stream/promises";
+import stream from "node:stream/promises";
 import ExternalResourceBuilder from "#core/external-resource-builder";
 import fetch from "#core/fetch";
-import tar from "#core/tar";
+import { extractTar } from "#core/tar";
 import { TmpDir } from "#core/tmp";
 
 const WHISPER_VERSION = "latest"; // "next";
@@ -50,13 +50,11 @@ export default class ExternalResource extends ExternalResourceBuilder {
         if ( !res.ok ) return res;
 
         // download and unpack
-        await pipeline(
-            res.body,
-            tar.extract( {
-                "cwd": tmp.path,
-                "strip": 1,
-            } )
-        );
+        await extractTar( {
+            "input": stream.Readable.toWeb( res.body ),
+            "cwd": tmp.path,
+            "strip": 1,
+        } );
 
         res = childProcess.spawnSync( "npm", [ "install", "cmake-js", "node-addon-api" ], {
             "cwd": tmp.path,
