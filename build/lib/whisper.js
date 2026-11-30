@@ -1,6 +1,5 @@
 import childProcess from "node:child_process";
 import fs from "node:fs";
-import stream from "node:stream/promises";
 import ExternalResourceBuilder from "#core/external-resource-builder";
 import fetch from "#core/fetch";
 import { extractTar } from "#core/tar";
@@ -50,9 +49,8 @@ export default class ExternalResource extends ExternalResourceBuilder {
         if ( !res.ok ) return res;
 
         // download and unpack
-        await extractTar( {
-            "input": stream.Readable.toWeb( res.body ),
-            "cwd": tmp.path,
+        await extractTar( res.body, {
+            "output": tmp.path,
             "strip": 1,
         } );
 
