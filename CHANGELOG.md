@@ -1,5 +1,21 @@
 # Changelog
 
+### v2.8.47 (2026-12-03)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: refactor tar api (● [c8d1b52](https://github.com/zerocluster/whisper/commit/c8d1b52); 👬 zdm)
+
+- \[PATCH] refactor: update tar extraction implementation (● [6764f9d](https://github.com/zerocluster/whisper/commit/6764f9d); 👬 zdm)
+
+**Other changes**:
+
+- chore: lint (● [4b69734](https://github.com/zerocluster/whisper/commit/4b69734); 👬 zdm)
+
+- chore(deps): update locked dependencies (● [36858e1](https://github.com/zerocluster/whisper/commit/36858e1), [8dd963f](https://github.com/zerocluster/whisper/commit/8dd963f), [0a369f3](https://github.com/zerocluster/whisper/commit/0a369f3); 👬 zdm)
+
+Compare with the previous release: [v2.8.46...v2.8.47](https://github.com/zerocluster/whisper/compare/v2.8.46...v2.8.47)
+
 ### v2.8.46 (2026-11-28)
 
 **Other changes**:
