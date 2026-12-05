@@ -1,5 +1,17 @@
 # Changelog
 
+### v2.9.0 (2026-12-05)
+
+**New features**:
+
+- \[MINOR] feat: rename env.name to env.appName (● [4f79147](https://github.com/zerocluster/whisper/commit/4f79147); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [e5a43e9](https://github.com/zerocluster/whisper/commit/e5a43e9), [55cd390](https://github.com/zerocluster/whisper/commit/55cd390); 👬 zdm)
+
+Compare with the previous release: [v2.8.49...v2.9.0](https://github.com/zerocluster/whisper/compare/v2.8.49...v2.9.0)
+
 ### v2.8.49 (2026-12-04)
 
 **Other changes**:
