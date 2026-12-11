@@ -12,7 +12,7 @@ Features:
 docker run --rm -it \
     -v /var/local/zerocluster/whisper:/var/local/package \
     -v devel_whisper:/var/local/package/data \
-    -p 81:81 \
+    -p 80:80 \
     --entrypoint bash \
     ghcr.io/zerocluster/whisper:next
 ```
