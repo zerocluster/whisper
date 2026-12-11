@@ -1,6 +1,6 @@
 {
     "name": "@zerocluster/whisper-build",
-    "version": "2.9.1",
+    "version": "2.9.2",
     "private": true,
     "homepage": "https://zerocluster.github.io/whisper/",
     "bugs": {
