@@ -1,6 +1,6 @@
 {
     "name": "@zerocluster/whisper",
-    "version": "2.9.2",
+    "version": "2.9.3",
     "private": true,
     "description": "Whisper STT",
     "keywords": [

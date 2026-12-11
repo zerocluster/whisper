@@ -1,5 +1,17 @@
 # Changelog
 
+### v2.9.3 (2026-12-11)
+
+**Bug fixes**:
+
+- \[PATCH] fix: update whisper development port to 80 (● [430ff75](https://github.com/zerocluster/whisper/commit/430ff75); 👬 zdm)
+
+**Other changes**:
+
+- docs: update docs (● [1f9809c](https://github.com/zerocluster/whisper/commit/1f9809c); 👬 zdm)
+
+Compare with the previous release: [v2.9.2...v2.9.3](https://github.com/zerocluster/whisper/compare/v2.9.2...v2.9.3)
+
 ### v2.9.2 (2026-12-11)
 
 **Other changes**:
