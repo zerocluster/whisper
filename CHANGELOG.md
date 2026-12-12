@@ -1,5 +1,17 @@
 # Changelog
 
+### v2.9.5 (2026-12-12)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename app services to environments (● [5f00b6d](https://github.com/zerocluster/whisper/commit/5f00b6d); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [3571ca1](https://github.com/zerocluster/whisper/commit/3571ca1); 👬 zdm)
+
+Compare with the previous release: [v2.9.4...v2.9.5](https://github.com/zerocluster/whisper/compare/v2.9.4...v2.9.5)
+
 ### v2.9.4 (2026-12-11)
 
 **Other changes**:
