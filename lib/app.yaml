@@ -3,9 +3,11 @@ dependencies:
 
 environments:
   default:
-    components:
+    requiredComponents:
       whisper: true
       rpc: true
+
+    components: ~
 
 defaultEnvironmentName: default
 
