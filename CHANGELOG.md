@@ -1,5 +1,17 @@
 # Changelog
 
+### v2.9.6 (2026-12-13)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: add app required components (● [0ba1260](https://github.com/zerocluster/whisper/commit/0ba1260); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [0f496ad](https://github.com/zerocluster/whisper/commit/0f496ad); 👬 zdm)
+
+Compare with the previous release: [v2.9.5...v2.9.6](https://github.com/zerocluster/whisper/compare/v2.9.5...v2.9.6)
+
 ### v2.9.5 (2026-12-12)
 
 **Code refactoring**:
