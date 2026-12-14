@@ -1,5 +1,13 @@
 # Changelog
 
+### v2.9.9 (2026-12-14)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [35e2011](https://github.com/zerocluster/whisper/commit/35e2011); 👬 zdm)
+
+Compare with the previous release: [v2.9.8...v2.9.9](https://github.com/zerocluster/whisper/compare/v2.9.8...v2.9.9)
+
 ### v2.9.8 (2026-12-14)
 
 **Other changes**:
