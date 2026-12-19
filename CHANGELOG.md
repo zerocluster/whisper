@@ -1,5 +1,17 @@
 # Changelog
 
+### v2.9.13 (2026-12-19)
+
+**Bug fixes**:
+
+- \[PATCH] fix: rename environments to configurations (● [00f1053](https://github.com/zerocluster/whisper/commit/00f1053); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [af74644](https://github.com/zerocluster/whisper/commit/af74644), [88fe77b](https://github.com/zerocluster/whisper/commit/88fe77b); 👬 zdm)
+
+Compare with the previous release: [v2.9.12...v2.9.13](https://github.com/zerocluster/whisper/compare/v2.9.12...v2.9.13)
+
 ### v2.9.12 (2026-12-18)
 
 **Other changes**:
